@@ -15,7 +15,7 @@ http://localhost:3000 에서 확인합니다. 테스트는 npm test, 배포용 �
 
 ## 수정 위치
 
-- app/page.js — 입력 폼과 결과 화면
+- app/Home.js — 한국어(/)와 영어(/en) 공통 입력 폼, 언어 선택 및 결과 화면
 - app/fortune.mjs — 양력 날짜 검사와 운세 문구. 생년월일을 숫자로 바꿔 정해진 문구를 선택하는 오락용 로직입니다. 실제 사주 계산은 포함하지 않습니다.
 - app/style.css — 데스크톱과 모바일 스타일
 - public/red-sheep.png — 붉은 양 민화
