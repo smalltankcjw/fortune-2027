@@ -1,5 +1,6 @@
 'use client'
 import {useState,useRef} from 'react'
+import Image from 'next/image'
 import {format,validate,fortune} from './fortune.mjs'
 
 export default function Home(){
@@ -27,7 +28,7 @@ export default function Home(){
  return <>
  <header><a href="./"><b>福</b> 새해담</a><small>二〇二七　 ·　 丁未年</small></header>
  <main className={result?'reading':''}>
- <img src="/sheep.svg" alt="붉은 해와 매화 아래 서 있는 붉은 양"/>
+ <Image src="/red-sheep.png" width={1536} height={1024} sizes="(max-width: 760px) 89vw, (max-width: 1270px) 45vw, 554px" preload alt="금빛 보름달과 소나무 아래 복주머니를 달고 걷는 붉은 양"/>
  <section aria-live="polite">
  <div className="tag">정미년　丁未年</div>
  {result ? <>
